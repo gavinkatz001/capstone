@@ -1,0 +1,7 @@
+{
+  "holdout": "sfu",
+  "val_fraction": 0.2,
+  "elderly_policy": "eval_only",
+  "seed": 0,
+  "sha256": "145dd33771f6da9e91b0c3be3d566dfbd31f7a3d20061bdf53238c950d0fef3b"
+}
